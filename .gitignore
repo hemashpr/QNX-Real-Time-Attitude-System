@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.csv
+eadi_location_cache.json
+*.o
+*.a
+*.so
+*.elf
+*.map
+*.sym
+.settings/
+.project
+.cproject
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
