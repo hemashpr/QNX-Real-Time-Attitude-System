@@ -52,3 +52,8 @@ The MPU6500 supports pitch and roll estimation from accelerometer/gyroscope fusi
 This repository contains the final source baseline and validation procedure. It does not claim that target-side build, sensor calibration, timing performance or fault tests have been completed. Record actual results from the hardware before making performance claims.
 
 This is an experimental engineering system, not certified avionics or a flight instrument. See [the validation procedure](docs/validation.md).
+
+
+## Relationship to the lab mini-project
+
+This repository is a separate, smaller reference implementation. It is not the source folder used by the lab index repository's Experiment-501 entry. The two repositories currently use different source files and telemetry packet schemas; do not mix the C target from one with the Python receiver from the other. For the submitted lab mini-project, use the canonical [Experiment-501 folder](https://github.com/hemashpr/RTOS-Using-QNX/tree/main/Experiment-501).
