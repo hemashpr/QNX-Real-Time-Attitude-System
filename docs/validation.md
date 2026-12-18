@@ -55,3 +55,8 @@ Use keyboard test mode to check pitch/roll response, display rendering, reset be
 ## 7. Evidence
 
 Keep raw logs and publish a dated summary containing test setup, software/toolchain versions, measured results, failures and corrective actions. Do not substitute expected values or design targets for measured data.
+
+
+## Evidence boundary
+
+Keyboard test mode validates dashboard interaction and rendering only. It does not establish physical sensor accuracy, QNX scheduler behaviour, I2C reliability or end-to-end hardware timing. Keep test-mode evidence separate from target-run evidence. A completed validation report should identify the exact source revision and packet protocol used.
